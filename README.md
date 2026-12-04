@@ -1,18 +1,17 @@
 # Human vs. Autonomous AI Operator Classification in Advanced Persistent Threat Intrusions
 
+**Quick links:** [📄 Paper PDF](docs/Human_vs_AI_Operator_Classification_APT_Intrusions_Pagan.pdf) | [🎓 ProQuest publication - forthcoming](#proquest-publication) | [🗂️ Dataset and log files - access notes](#dataset-and-log-files) | [💻 Code repository](https://github.com/paganpraxis/Human-vs.-Autonomous-AI-Operator-Classification)
+
 > A controlled nine-session study of whether operator-host telemetry can distinguish human operators from one autonomous AI agent during a matched, APT29-style intrusion exercise.
 
-[![Read the full paper](https://img.shields.io/badge/Read_the_full_paper-PDF-B31B1B)](docs/Human_vs_AI_Operator_Classification_APT_Intrusions_Pagan.pdf)
 ![Sessions](https://img.shields.io/badge/Sessions-9-1F6FEB)
 ![Hypotheses](https://img.shields.io/badge/Hypotheses-3%2F3_supported-2EA44F)
 
-**Gary Pagan | The George Washington University | 2026**
+**Author: Dr. Gary Pagan | The George Washington University | 2026**
 
 | Study design | Analysis unit | Classifiers | Primary result |
 |---|---|---|---|
 | 5 human sessions and 4 autonomous-AI sessions completing the same seven-stage exercise | 951 held-out 30-second windows: 701 human and 250 AI | Gradient boosting, histogram gradient boosting, and XGBoost | XGBoost achieved 0.857 held-out-session macro-F1; all nine sessions were classified correctly |
-
-> **Read or download the complete praxis:** [Human vs. AI Operator Classification in APT Intrusions (PDF)](docs/Human_vs_AI_Operator_Classification_APT_Intrusions_Pagan.pdf)
 
 ## Abstract
 
@@ -59,6 +58,41 @@ Defenders reviewing operator-host telemetry of APT intrusions cannot reliably di
 ## Scope and interpretation
 
 The result is deliberately bounded. The autonomous AI class was one configuration - GLM 5.3 plus one custom agent harness - operating in a purpose-built Active Directory laboratory. The study did not evaluate adversarial imitation of human behavior, mixed human-AI operation, other AI models or prompts, independent campaigns, or predominantly target-side and network telemetry. The repository therefore supports a controlled feasibility claim, not a universal AI-attribution or production-detection claim.
+
+## About Dr. Gary Pagan
+
+**Dr. Gary Pagan** is a cybersecurity practitioner and applied AI researcher focused on AI-enabled threats, advanced persistent threat operator behavior, cyber defense, and detection engineering. As an Army Reserve Cyber Protection Team leader, his work includes traditional and cloud hunt missions against advanced persistent threats. His academic background includes a B.S. in Applied Mathematics and Statistics from Stony Brook University and an M.S. in Engineering Management from The George Washington University. He completed this Doctor of Engineering praxis at The George Washington University.
+
+## Contributors and acknowledgments
+
+This praxis is authored by **Dr. Gary Pagan**. The following contributors are recognized for the support, guidance, validation, and review acknowledged in the paper:
+
+| Contributor | Contribution acknowledged in the paper |
+|---|---|
+| **Marcos Malvido** | Support for the research and development of products contributing to the work; resources, encouragement, innovation, and commitment to advancing cybersecurity. |
+| **Austin Welborn** | Support for the research and development of products contributing to the work; resources, encouragement, innovation, and commitment to advancing cybersecurity. |
+| **Phillip Reed, PhD** | Guidance and review; member of the cybersecurity-professional expert validation panel. |
+| **Jacob Ulrich, PhD** | Guidance and review; member of the cybersecurity-professional expert validation panel. |
+| **Matthew Morris, PhD** | Guidance and review; member of the cybersecurity-professional expert validation panel. |
+| **Richard Scher** | Guidance and review. |
+| **Alane Lim, PhD** | Guidance and review. |
+
+## ProQuest publication
+
+> **Link forthcoming.** The permanent ProQuest publication URL will be added here when the record becomes available.
+
+## Dataset and log files
+
+The research dataset contains operator-host logs and terminal recordings from the nine controlled laboratory sessions. It is **not publicly downloadable**. Raw and derived log packages are restricted because they can contain terminal content, submitted commands, laboratory credentials, and private session mappings.
+
+The public reproducibility record includes:
+
+- [Dataset preprocessing and evidence-handling design](real_lab3_preprocessing_design.md)
+- [Freeze 1 manifest](reports/FREEZE_1.json)
+- [Freeze 2 manifest](reports/FREEZE_2.json)
+- [Analysis and preprocessing code](code/)
+
+If a sanitized dataset is deposited in a public repository later, this section and the quick link above can be replaced with its permanent DOI or URL.
 
 ## Repository contents
 
