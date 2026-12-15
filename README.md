@@ -63,6 +63,16 @@ The result is deliberately bounded. The autonomous AI class was one configuratio
 
 **Dr. Gary Pagan** is a cybersecurity practitioner and applied AI researcher focused on AI-enabled threats, advanced persistent threat operator behavior, cyber defense, and detection engineering. As an Army Reserve Cyber Protection Team leader, his work includes traditional and cloud hunt missions against advanced persistent threats. His academic background includes a B.S. in Applied Mathematics and Statistics from Stony Brook University and an M.S. in Engineering Management from The George Washington University. He completed this Doctor of Engineering praxis at The George Washington University.
 
+## Praxis Research Committee
+
+| Name | Committee role | Academic title |
+|---|---|---|
+| **Jonathan Ng** | Praxis Director | Professorial Lecturer in Engineering and Applied Science |
+| **John M. Fossaceca** | Committee Chair | Adjunct Professor of Engineering and Applied Science |
+| **Amir Etemadi** | Committee Member | Adjunct Professor of Engineering and Applied Science |
+
+See the certification page (p. ii) of the [praxis paper](docs/Human_vs_AI_Operator_Classification_APT_Intrusions_Pagan.pdf).
+
 ## Contributors and acknowledgments
 
 This praxis is authored by **Dr. Gary Pagan**. The following contributors are recognized for the support, guidance, validation, and review acknowledged in the paper:
