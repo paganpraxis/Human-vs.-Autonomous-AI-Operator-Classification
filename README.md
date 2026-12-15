@@ -33,7 +33,7 @@ Defenders reviewing operator-host telemetry of APT intrusions cannot reliably di
 
 | ID | Research question | Corresponding hypothesis |
 |---|---|---|
-| **RQ1 / H1** | Which behavioral features distinguish a human attack from an autonomous AI APT? | Features found within operator-submitted commands, such as command length, flags, pipes, chaining, and redirects, will improve classification of human versus autonomous-AI APT. |
+| **RQ1** | Which behavioral features distinguish a human attack from an autonomous AI APT? | Features found within operator-submitted commands, such as command length, flags, pipes, chaining, and redirects, will improve classification of human versus autonomous-AI APT. |
 | **RQ2 / H2** | Which boosting classifier - gradient boosting, histogram gradient boosting, or XGBoost - achieves the best detection performance? | XGBoost will achieve the highest macro-F1 for detection. |
 | **RQ3 / H3** | Can an autonomous-AI APT be identified with XGBoost within each tested ATT&CK stage group: Discovery; Execution; and Lateral Movement and Collection? | An autonomous-AI APT can be distinguished and classified within each tested ATT&CK stage group. |
 
