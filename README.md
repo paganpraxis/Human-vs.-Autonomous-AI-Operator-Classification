@@ -9,6 +9,8 @@
 
 **Author: Dr. Gary Pagan | The George Washington University | January 8, 2027**
 
+**ORCID iD:** [0009-0002-5382-1446](https://orcid.org/0009-0002-5382-1446)
+
 | Study design | Analysis unit | Classifiers | Primary result |
 |---|---|---|---|
 | 5 human sessions and 4 autonomous-AI sessions completing the same seven-stage exercise | 951 held-out 30-second windows: 701 human and 250 AI | Gradient boosting, histogram gradient boosting, and XGBoost | XGBoost achieved 0.857 held-out-session macro-F1; all nine sessions were classified correctly |
