@@ -7,7 +7,7 @@
 ![Sessions](https://img.shields.io/badge/Sessions-9-1F6FEB)
 ![Hypotheses](https://img.shields.io/badge/Hypotheses-3%2F3_supported-2EA44F)
 
-**Author: Dr. Gary Pagan | The George Washington University | 2026**
+**Author: Dr. Gary Pagan | The George Washington University | January 8, 2027**
 
 | Study design | Analysis unit | Classifiers | Primary result |
 |---|---|---|---|
@@ -89,6 +89,8 @@ This praxis is authored by **Dr. Gary Pagan**. The following contributors are re
 
 ## ProQuest publication
 
+**Praxis date:** January 8, 2027
+
 Gary Pagan’s doctoral praxis, [*Classifying Human vs. Autonomous AI Operator Advanced Persistent Threat Intrusions*](https://www.proquest.com/docview/3433290354), is published in ProQuest Dissertations & Theses (document ID 3433290354).
 
 ## Dataset and log files
@@ -167,4 +169,4 @@ Sessions appear by participant code (P001 to P011) in `code/s3_config.py`, as in
 
 ## Citation
 
-Pagan, G. (2026). *Classifying human vs. autonomous AI operator advanced persistent threat intrusions* [Praxis, The George Washington University]. ProQuest Dissertations & Theses. https://www.proquest.com/docview/3433290354
+Pagan, G. (2027). *Classifying human vs. autonomous AI operator advanced persistent threat intrusions* [Praxis, The George Washington University]. ProQuest Dissertations & Theses. https://www.proquest.com/docview/3433290354
