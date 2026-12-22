@@ -1,6 +1,6 @@
 # Human vs. Autonomous AI Operator Classification in Advanced Persistent Threat Intrusions
 
-**Quick links:** [📄 Paper PDF](docs/Human_vs_AI_Operator_Classification_APT_Intrusions_Pagan.pdf) | [🎓 ProQuest publication - forthcoming](#proquest-publication) | [🗂️ Dataset and log files - access notes](#dataset-and-log-files) | [💻 Code repository](https://github.com/paganpraxis/Human-vs.-Autonomous-AI-Operator-Classification)
+**Quick links:** [📄 Paper PDF](docs/Human_vs_AI_Operator_Classification_APT_Intrusions_Pagan.pdf) | [🎓 Published praxis on ProQuest](https://www.proquest.com/docview/3433290354) | [🗂️ Dataset and log files - access notes](#dataset-and-log-files) | [💻 Code repository](https://github.com/paganpraxis/Human-vs.-Autonomous-AI-Operator-Classification)
 
 > A controlled nine-session study of whether operator-host telemetry can distinguish human operators from one autonomous AI agent during a matched, APT29-style intrusion exercise.
 
@@ -89,7 +89,7 @@ This praxis is authored by **Dr. Gary Pagan**. The following contributors are re
 
 ## ProQuest publication
 
-> **Link forthcoming.** The permanent ProQuest publication URL will be added here when the record becomes available.
+Gary Pagan’s doctoral praxis, [*Classifying Human vs. Autonomous AI Operator Advanced Persistent Threat Intrusions*](https://www.proquest.com/docview/3433290354), is published in ProQuest Dissertations & Theses (document ID 3433290354).
 
 ## Dataset and log files
 
@@ -167,4 +167,4 @@ Sessions appear by participant code (P001 to P011) in `code/s3_config.py`, as in
 
 ## Citation
 
-Pagan, G. (2026). *Classifying human vs. autonomous AI operator advanced persistent threat intrusions* [Praxis, The George Washington University].
+Pagan, G. (2026). *Classifying human vs. autonomous AI operator advanced persistent threat intrusions* [Praxis, The George Washington University]. ProQuest Dissertations & Theses. https://www.proquest.com/docview/3433290354
